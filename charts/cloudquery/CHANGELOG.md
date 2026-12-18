@@ -1,5 +1,12 @@
 # Changelog
 
+## [40.0.1](https://github.com/cloudquery/helm-charts/compare/cloudquery-40.0.0...cloudquery-40.0.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency cloudquery/cloudquery to v6.52.0 ([#925](https://github.com/cloudquery/helm-charts/issues/925)) ([b4bf0b2](https://github.com/cloudquery/helm-charts/commit/b4bf0b2639e951931b29c1336486054855af85fe))
+
 ## [40.0.0](https://github.com/cloudquery/helm-charts/compare/cloudquery-39.0.4...cloudquery-40.0.0) (2026-12-02)
 
 
